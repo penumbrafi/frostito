@@ -65,7 +65,7 @@ curve25519-dalek = { version = "4.1", default-features = false, features = ["dig
 # `use pasta_curves` paths working; the pallas backend only touches stable
 # ff/group traits (Field/PrimeField/FromUniformBytes/Group/GroupEncoding) -
 # except `Field::random`, which ff 0.14 moved onto rand_core 0.10 (see curve.rs).
-pasta_curves = { package = "zakura-pasta-curves", version = "2.0", default-features = false, features = ["alloc"], optional = true }
+pasta_curves = { package = "zakura-pasta-curves", version = "4.0", default-features = false, features = ["alloc"], optional = true }
 
 # secp256k1 - for Bitcoin compatibility
 k256 = { version = "0.13", default-features = false, features = ["arithmetic", "ecdsa"], optional = true }
